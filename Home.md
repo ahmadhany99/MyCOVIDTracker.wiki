@@ -104,3 +104,22 @@ Attendees: Ahmad Hamdy, Amr Hefny Amrwar, Mohona Mazumdar, Jasmine Lebel, Sofiya
 7. Fixed efforts in the USB
 8. Updated USB and added extra features
 9. Chose user stories to be completed for Sprint 1 and Sprint 2
+
+## Meeting 7
+
+Date: 24 January 2022
+
+Time: 7:55 PM - 8:09 PM
+
+Location: Discord server (Online)
+
+Attendees: Ahmad Hamdy, Amr Hefny Amrwar, Mohona Mazumdar, Jasmine Lebel, Sofiya Taver, Allan Paul Lopez, Michael Laplaine-Pereira, Hadi Hawi, Minh-Tam Do
+
+### Agenda Items
+1. we need to change release plan. Assigned to Ahmad, Jasmine, Mohona and Amr 
+2. we need to change the user stories in SAD. Assigned to Allan, Ahmad, Sofiya 
+3. we need the database design in the SAD. Assigned to Micheal, Sofiya and Ahmad 
+4. Add the UML diagram and class diagram in the SAD. Assigned to Minh, Jasmine ,Mohona and Ahmad 
+5. Choose to stay with MYSQL for the database
+6. Assigned Ahmad, Hadi and Amr to do the runnable frontend
+7. Assigned Sofiya, Micheal, Ahmad will do the testing plan
