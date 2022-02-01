@@ -123,3 +123,18 @@ Attendees: Ahmad Hamdy, Amr Hefny Amrwar, Mohona Mazumdar, Jasmine Lebel, Sofiya
 5. Choose to stay with MYSQL for the database
 6. Assigned Ahmad, Hadi and Amr to do the runnable frontend
 7. Assigned Sofiya, Micheal, Ahmad will do the testing plan
+
+## Meeting 8
+
+Date: 27 January 2022
+
+Time: 7:00 PM - 7:45 PM
+
+Location: Discord server (Online)
+
+Attendees: Ahmad Hamdy, Amr Hefny Amrwar, Mohona Mazumdar, Allan Paul Lopez, Michael Laplaine-Pereira, Hadi Hawi
+
+### Agenda Items
+1. Presented database design, and made modifications
+2. Reviewed testing plan 
+3. Reviewed UI prototype comments
