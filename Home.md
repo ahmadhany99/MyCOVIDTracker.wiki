@@ -138,3 +138,26 @@ Attendees: Ahmad Hamdy, Amr Hefny Amrwar, Mohona Mazumdar, Allan Paul Lopez, Mic
 1. Presented database design, and made modifications
 2. Reviewed testing plan 
 3. Reviewed UI prototype comments
+
+## Meeting 9 
+Date: 27 January 2022
+
+Time: 7:00 PM - 7:15 PM
+
+Location: Discord server (Online)
+
+Attendees: Ahmad Hamdy, Mohona Mazumdar, Allan Paul Lopez, Michael Laplaine-Pereira, Hadi Hawi, Jasmine Lebel, Sofiya Taver
+
+### Agenda Items for Monday sprint 1 present
+1. Minh will present the USB 
+2. Ahmad will present release plan
+3. Sofiya will present logical view and process view in viewpoints 
+4. Minh will present user stories in viewpoints
+5. Michael will present database design in viewpoints
+6. Jasmine  will present context diagram, domain model and class diagram in viewpoints
+7. Mohona will present component diagram
+8. Amr, Ahmad, Jasmine and Mohona will present risk analysis
+9. Allan will present UI prototype
+10. Sofiya and Michael will present testing plan
+11. Amr and Ahmad will present the running code for frontend
+12. Jasmine will present the SSR
