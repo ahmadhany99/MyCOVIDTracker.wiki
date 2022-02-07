@@ -148,7 +148,7 @@ Location: Discord server (Online)
 
 Attendees: Ahmad Hamdy, Mohona Mazumdar, Allan Paul Lopez, Michael Laplaine-Pereira, Hadi Hawi, Jasmine Lebel, Sofiya Taver
 
-### Agenda Items for Monday sprint 1 present
+### Agenda Items for Monday sprint 1 presentation 
 1. Minh will present the USB 
 2. Ahmad will present release plan
 3. Sofiya will present logical view and process view in viewpoints 
