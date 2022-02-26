@@ -167,7 +167,7 @@ Attendees: Ahmad Hamdy, Mohona Mazumdar, Allan Paul Lopez, Michael Laplaine-Pere
 Meeting 10
 Date: 26 Feburary 2022
 
-Time: 12:00 PM - 7:15 PM
+Time: 12:00 PM - 1:00 PM
 
 Location: Discord server (Online)
 
