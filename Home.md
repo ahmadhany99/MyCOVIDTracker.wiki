@@ -161,3 +161,18 @@ Attendees: Ahmad Hamdy, Mohona Mazumdar, Allan Paul Lopez, Michael Laplaine-Pere
 10. Sofiya and Michael will present testing plan
 11. Amr and Ahmad will present the running code for frontend
 12. Jasmine will present the SSR
+
+
+
+Meeting 10
+Date: 26 Feburary 2022
+
+Time: 12:00 PM - 7:15 PM
+
+Location: Discord server (Online)
+
+Attendees: Ahmad Hamdy, Mohona Mazumdar, Allan Paul Lopez, Michael Laplaine-Pereira, Jasmine Lebel, Sofiya Taver, Amr Hefny, Minh-Tam Do
+
+Agenda Items
+
+Today we assigned tasks for sprint 3 and how we divided our work. Also, we talked about the projeect (beta) and keep track of our progress for each task. We are trying to improve our communication and try to help each other. We also talked what how we will present on monday Sprint #2.    
